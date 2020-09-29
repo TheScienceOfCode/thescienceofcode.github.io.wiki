@@ -23,3 +23,22 @@
   ```
 
 For more info [see these instructions to install Hugo](https://gohugo.io/getting-started/installing/).
+
+## Run the project
+
+* Open the folder *themes/tranquilpeak*.
+* Execute:
+
+  ```
+  # Just the first time
+  npm install
+
+  # Always
+  npm run start
+  ```
+
+* On a different command prompt, on the root folder execute:
+
+  ```
+  hugo server -w --noHTTPCache --disableFastRender -v
+  ```
