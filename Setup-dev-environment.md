@@ -26,6 +26,14 @@ For more info [see these instructions to install Hugo](https://gohugo.io/getting
 
 ## Run the project
 
+### To work just on Hugo (site contents)
+
+```
+hugo server
+```
+
+### To modify the site and theme
+
 * Open the folder *themes/tranquilpeak*.
 * Execute:
 
