@@ -26,13 +26,13 @@ For more info [see these instructions to install Hugo](https://gohugo.io/getting
 
 ## Run the project
 
-### To work just on Hugo (site contents)
+### To work on Hugo (site contents)
 
 ```
 hugo server
 ```
 
-### To modify the site and theme
+### To modify the site structure/theme
 
 * Alternative 1: Run **_run-dev.ps1** script using [Powershell](https://equilaterus.github.io/wikilaterus/wiki/Programming-Powershell.html).
 
