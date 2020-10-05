@@ -31,3 +31,5 @@ Example: https://github.com/TheScienceOfCode/thescienceofcode.github.io/commit/d
   cd .\themes\tranquilpeak
   npm install grunt-exec --save-dev
   ```
+
+* Repo files changed to always use *dev* version (that happens after using *npm run start* on the theme folder), instead of building locally the CI/CD script builds the theme and updates the static theme files after each push to *master*. [You can see the script here](https://github.com/TheScienceOfCode/thescienceofcode.github.io/blob/dev/.github/workflows/gh-pages.yml).
