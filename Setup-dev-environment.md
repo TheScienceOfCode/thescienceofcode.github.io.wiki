@@ -34,19 +34,23 @@ hugo server
 
 ### To modify the site and theme
 
-* Open the folder *themes/tranquilpeak*.
-* Execute:
+* Alternative 1: Run **_run-dev.ps1** script using [Powershell](https://equilaterus.github.io/wikilaterus/wiki/Programming-Powershell.html).
 
-  ```
-  # Just the first time
-  npm install
+* Alternative 2:
 
-  # Always
-  npm run start
-  ```
+  * Open the folder *themes/tranquilpeak*.
+  * Execute:
 
-* On a different command prompt, on the root folder execute:
+    ```
+    # Just the first time
+    npm install
+    
+    # Always
+    npm run start
+    ```
 
-  ```
-  hugo server -w --noHTTPCache --disableFastRender -v
-  ```
+  * On a different command prompt, on the root folder execute:
+
+    ```
+    hugo server -w --noHTTPCache --disableFastRender -v
+    ```
